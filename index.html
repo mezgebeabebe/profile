@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic and professional profile of Mezgebedingil Abebe, Geospatial Data Analyst specialising in GIS, Remote Sensing and Earth Observation.">
+  <meta name="theme-color" content="#102a43">
+  <title>Mezgebedingil Abebe | Geospatial Data Analyst</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --navy: #102a43;
+      --navy-2: #173f5f;
+      --blue: #2878a8;
+      --teal: #24a6a0;
+      --ink: #243746;
+      --muted: #647789;
+      --paper: #f4f7fa;
+      --white: #fff;
+      --line: #e2eaf0;
+      --soft-blue: #eaf3f8;
+      --shadow: 0 16px 42px rgba(16, 42, 67, .08);
+      --radius: 16px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      font-family: "DM Sans", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.7;
+    }
+    h1, h2, h3, h4 { font-family: "Manrope", sans-serif; line-height: 1.25; }
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: #b9e8ed; text-transform: uppercase; letter-spacing: .14em;
+      font-size: .75rem; font-weight: 700;
+    }
+    .eyebrow:before { content: ""; width: 26px; height: 2px; background: var(--teal); }
+    .hero {
+      color: var(--white);
+      background:
+        radial-gradient(circle at 85% 20%, rgba(36,166,160,.24), transparent 28%),
+        linear-gradient(125deg, #0b2238 0%, #143d5b 60%, #17647a 100%);
+      padding: 82px 0 76px;
+      position: relative; overflow: hidden;
+    }
+    .hero:after {
+      content: ""; position: absolute; width: 520px; height: 520px; right: -210px; bottom: -340px;
+      border: 1px solid rgba(255,255,255,.15); border-radius: 50%;
+      box-shadow: 0 0 0 45px rgba(255,255,255,.025), 0 0 0 90px rgba(255,255,255,.02);
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 900px; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -.045em; margin: 20px 0 12px; }
+    .hero .role { color: #c9e6ef; font-size: clamp(1.05rem, 2vw, 1.35rem); font-weight: 600; }
+    .hero .intro { max-width: 790px; margin-top: 22px; color: #e1edf3; font-size: 1.04rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 12px 19px; border-radius: 9px; text-decoration: none; font-weight: 700;
+      transition: .2s ease; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-light { background: white; color: var(--navy); }
+    .btn-outline { color: white; border-color: rgba(255,255,255,.55); background: transparent; }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+    nav {
+      position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+      backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 20px; }
+    .brand { font-family: "Manrope", sans-serif; font-weight: 800; color: var(--navy); text-decoration: none; white-space: nowrap; }
+    .nav-links { display: flex; list-style: none; gap: 23px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: #526779; font-size: .9rem; font-weight: 700; }
+    .nav-links a:hover { color: var(--blue); }
+    section { padding: 76px 0; }
+    section.alt { background: #edf3f7; }
+    .section-head { max-width: 760px; margin: 0 auto 38px; text-align: center; }
+    .section-kicker { color: var(--blue); text-transform: uppercase; letter-spacing: .13em; font-size: .73rem; font-weight: 800; }
+    .section-head h2 { color: var(--navy); font-size: clamp(1.8rem, 3vw, 2.45rem); margin: 9px 0 12px; letter-spacing: -.025em; }
+    .section-head p { color: var(--muted); }
+    .profile-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(250px, .8fr); gap: 34px; align-items: start; }
+    .profile-copy, .profile-card, .panel, .project-card, .experience, .education-card, .contact-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+    }
+    .profile-copy { padding: 32px; }
+    .profile-copy p + p { margin-top: 17px; }
+    .profile-card { padding: 25px; text-align: center; }
+    .profile-card img { width: 100%; max-width: 250px; aspect-ratio: 4/5; object-fit: cover; border-radius: 12px; background: var(--soft-blue); }
+    .profile-card h3 { margin-top: 17px; color: var(--navy); }
+    .profile-card p { color: var(--muted); font-size: .9rem; margin-top: 5px; }
+    .quick-facts { list-style: none; text-align: left; margin-top: 20px; }
+    .quick-facts li { display: flex; gap: 11px; padding: 9px 0; border-top: 1px solid var(--line); font-size: .9rem; }
+    .quick-facts i { color: var(--blue); width: 18px; margin-top: 5px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .tag { background: var(--soft-blue); color: #235d7c; border-radius: 30px; padding: 7px 11px; font-size: .8rem; font-weight: 700; }
+    .research-banner {
+      margin-top: 28px; padding: 25px 28px; border-radius: var(--radius);
+      background: linear-gradient(110deg, #e8f4f7, #f3f8fb); border-left: 4px solid var(--teal);
+    }
+    .research-banner h3 { color: var(--navy); margin-bottom: 8px; font-size: 1.1rem; }
+    .research-banner p { color: #486174; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .panel { padding: 25px; }
+    .panel-icon {
+      width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px;
+      background: var(--soft-blue); color: var(--blue); font-size: 1.2rem; margin-bottom: 17px;
+    }
+    .panel h3 { color: var(--navy); font-size: 1.08rem; margin-bottom: 12px; }
+    .clean-list { list-style: none; }
+    .clean-list li { position: relative; padding-left: 18px; margin: 8px 0; color: #526779; font-size: .93rem; }
+    .clean-list li:before { content: "•"; position: absolute; left: 0; color: var(--teal); font-weight: 900; }
+    .tool-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .tool-group { padding: 23px 25px; border-radius: 13px; background: white; border: 1px solid var(--line); }
+    .tool-group h3 { color: var(--navy); font-size: 1.03rem; margin-bottom: 13px; }
+    .tool-group h3 i { color: var(--blue); margin-right: 9px; }
+    .tool-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tool-chips span { background: #f0f5f8; color: #40596c; border: 1px solid #e4edf2; padding: 6px 10px; border-radius: 7px; font-size: .84rem; }
+    .research-note { color: var(--muted); font-size: .88rem; margin-top: 18px; }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .project-card { padding: 27px; border-top: 4px solid var(--blue); }
+    .project-card .project-type { color: var(--blue); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .project-card h3 { color: var(--navy); font-size: 1.15rem; margin: 9px 0 8px; }
+    .project-card .meta { color: var(--muted); font-size: .85rem; margin-bottom: 14px; }
+    .project-card p { color: #526779; font-size: .94rem; }
+    .project-card ul { margin: 13px 0 0 19px; color: #526779; font-size: .91rem; }
+    .project-card li { margin: 6px 0; }
+    .timeline { display: grid; gap: 18px; }
+    .experience { padding: 27px 30px; }
+    .experience-top { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; }
+    .experience h3 { color: var(--navy); font-size: 1.15rem; }
+    .company { color: var(--muted); margin-top: 5px; font-size: .92rem; }
+    .date { white-space: nowrap; color: #226b91; background: var(--soft-blue); border-radius: 30px; padding: 6px 12px; font-size: .8rem; font-weight: 800; }
+    .experience ul { margin: 17px 0 0 19px; columns: 2; column-gap: 35px; color: #526779; font-size: .92rem; }
+    .experience li { margin: 0 0 9px; break-inside: avoid; }
+    .education-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .education-card { padding: 28px; }
+    .education-card i { color: var(--blue); font-size: 1.5rem; }
+    .education-card h3 { color: var(--navy); font-size: 1.12rem; margin: 13px 0 7px; }
+    .education-card .institution { color: var(--muted); }
+    .education-card .year { color: var(--blue); font-weight: 800; margin-top: 10px; font-size: .9rem; }
+    .training-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .training { background: white; border: 1px solid var(--line); padding: 18px; border-radius: 12px; color: #526779; font-size: .9rem; }
+    .training i { color: var(--blue); margin-right: 8px; }
+    .contact-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 22px; }
+    .contact-card { padding: 30px; }
+    .contact-card.dark { background: var(--navy); color: white; border: none; }
+    .contact-card h3 { font-size: 1.25rem; margin-bottom: 15px; }
+    .contact-card.dark p { color: #d7e5ed; }
+    .contact-list { list-style: none; margin-top: 18px; }
+    .contact-list li { display: flex; gap: 12px; align-items: center; margin: 13px 0; }
+    .contact-list i { width: 18px; color: #6fd0cb; }
+    .contact-list a { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+    .contact-list a:hover { text-decoration: underline; }
+    .contact-message { color: var(--muted); }
+    footer { background: #0b2033; color: #c5d3dc; text-align: center; padding: 25px 0; font-size: .85rem; }
+    .back-top { position: fixed; right: 20px; bottom: 20px; width: 42px; height: 42px; display: grid; place-items: center; background: var(--navy); color: white; border-radius: 50%; text-decoration: none; box-shadow: var(--shadow); }
+    @media (max-width: 900px) {
+      .nav-inner { flex-direction: column; padding: 14px 0; }
+      .nav-links { justify-content: center; gap: 12px 18px; }
+      .profile-grid, .contact-wrap { grid-template-columns: 1fr; }
+      .profile-card { max-width: 480px; margin: 0 auto; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .training-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 650px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .hero { padding: 62px 0 55px; }
+      section { padding: 58px 0; }
+      .grid-3, .tool-groups, .projects, .education-grid, .training-grid { grid-template-columns: 1fr; }
+      .experience-top { flex-direction: column; }
+      .date { white-space: normal; }
+      .experience ul { columns: 1; }
+      .profile-copy, .experience, .project-card { padding: 23px; }
+    }
+    @media print {
+      nav, .hero-actions, .back-top { display: none !important; }
+      body { background: white; }
+      .hero { padding: 35px 0; print-color-adjust: exact; }
+      section { padding: 28px 0; break-inside: avoid; }
+      .panel, .profile-copy, .profile-card, .project-card, .experience, .education-card { box-shadow: none; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="container hero-inner">
+      <span class="eyebrow">Earth Observation · Geospatial Analysis · Natural Hazards</span>
+      <h1>Mezgebedingil Abebe</h1>
+      <div class="role">Geospatial Data Analyst | GIS, Remote Sensing &amp; Earth Observation</div>
+      <p class="intro">
+        Geospatial and Earth Observation professional with 13+ years of experience spanning GIS,
+        remote sensing, spatial data analysis, geospatial databases and information management.
+        Interested in advancing satellite-based environmental monitoring and natural-hazard
+        assessment through machine learning and emerging geospatial foundation models.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#contact"><i class="fa-regular fa-envelope"></i> Contact</a>
+        <a class="btn btn-outline" href="https://1drv.ms/f/c/abc1c99b8b3f1305/EhNZePGgepNBlSDPyax8GmQBUx-BjbSUd0f-a5-2-nCFaA?e=07JkuX" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-folder-open"></i> View Portfolio</a>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Mezgebedingil Abebe</a>
+      <ul class="nav-links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#research">Research Interests</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#projects">Research &amp; Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="profile">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">About</div>
+          <h2>Professional Profile</h2>
+          <p>Academic training in remote sensing and geoinformatics, combined with applied experience in geospatial analysis and environmental information.</p>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-copy">
+            <p>
+              I am a Geospatial Data Analyst with more than 13 years of professional experience
+              in GIS, remote sensing, geospatial database administration, spatial data analysis
+              and information management across government, humanitarian and development settings
+              in Ethiopia. I hold an MSc in Remote Sensing and Geoinformatics from Addis Ababa
+              University and a BSc in Geoinformatics from Adama University.
+            </p>
+            <p>
+              In my current role with the International Organization for Migration (IOM), I support
+              the Shelter, Land and Site Coordination (SLSC) context through geospatial information
+              management, partner-data integration, site monitoring, spatial analysis, dashboards
+              and analytical information products. My work involves transforming complex spatial
+              and operational datasets into consistent evidence for coordination and decision-making.
+            </p>
+            <p>
+              My applied Earth Observation experience includes multi-temporal land-use and land-cover
+              change analysis around 59 displacement sites in Ethiopia using Google Earth Engine,
+              Sentinel-2 and Landsat imagery for the 2020–2024 period. My academic research also
+              provided a foundation in flood-hazard modelling, integrating hydrological and
+              environmental variables using GIS and remote sensing approaches.
+            </p>
+            <p>
+              I am now particularly interested in research at the intersection of Earth Observation,
+              natural hazards and Artificial Intelligence. I aim to develop deeper expertise in
+              machine learning, multimodal Earth Observation and geospatial foundation models, with
+              applications to flood and landslide monitoring, environmental change detection and
+              hazard-impact assessment.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Earth Observation</span>
+              <span class="tag">Remote Sensing</span>
+              <span class="tag">GIS &amp; Spatial Analysis</span>
+              <span class="tag">Flood Modelling</span>
+              <span class="tag">Environmental Monitoring</span>
+              <span class="tag">Geospatial Data Integration</span>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <img src="portfolio.JPG" alt="Professional portrait of Mezgebedingil Abebe">
+            <h3>Mezgebedingil Abebe</h3>
+            <p>Geospatial Data Analyst</p>
+            <ul class="quick-facts">
+              <li><i class="fa-solid fa-location-dot"></i><span>Addis Ababa, Ethiopia</span></li>
+              <li><i class="fa-solid fa-graduation-cap"></i><span>MSc, Remote Sensing and Geoinformatics</span></li>
+              <li><i class="fa-solid fa-satellite"></i><span>GIS, Remote Sensing and Earth Observation</span></li>
+              <li><i class="fa-solid fa-briefcase"></i><span>13+ years of professional experience</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="research-banner">
+          <h3><i class="fa-solid fa-microscope"></i> Research motivation</h3>
+          <p>
+            To investigate how multi-source satellite observations, terrain and environmental
+            datasets, and emerging AI methods can improve the detection, monitoring and assessment
+            of natural hazards—particularly floods and landslides—and support more transferable,
+            evidence-based hazard analysis across different environments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="research">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Prospective doctoral research</div>
+          <h2>Research Interests</h2>
+          <p>Areas I am motivated to investigate and develop through doctoral research. These are research interests, not claims of established specialist expertise.</p>
+        </div>
+        <div class="grid-3">
+          <article class="panel">
+            <div class="panel-icon"><i class="fa-solid fa-water"></i></div>
+            <h3>Flood and Hydrological Hazards</h3>
+            <ul class="clean-list">
+              <li>Satellite-based flood extent and change monitoring</li>
+              <li>Integration of rainfall, terrain, land cover and hydrological information</li>
+              <li>Flood-impact and sediment assessment</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <div class="panel-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+            <h3>Landslides and Geomorphological Hazards</h3>
+            <ul class="clean-list">
+              <li>Remote-sensing-based landslide detection</li>
+              <li>Terrain, geological and environmental data integration</li>
+              <li>Susceptibility and change assessment</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <div class="panel-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>AI for Earth Observation</h3>
+            <ul class="clean-list">
+              <li>Machine learning for geospatial classification and prediction</li>
+              <li>Multimodal and self-supervised learning approaches</li>
+              <li>Potential applications of pretrained geospatial foundation models</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Technical profile</div>
+          <h2>Technical Skills &amp; Tools</h2>
+          <p>Tools and methods used in professional and academic work. Advanced AI and hyperspectral methods are identified as areas for further doctoral development.</p>
+        </div>
+        <div class="tool-groups">
+          <div class="tool-group">
+            <h3><i class="fa-solid fa-satellite"></i> Remote Sensing &amp; Earth Observation</h3>
+            <div class="tool-chips">
+              <span>Google Earth Engine</span><span>Sentinel-2</span><span>Landsat</span>
+              <span>Multi-temporal imagery</span><span>Land-cover mapping</span><span>Change detection</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3><i class="fa-solid fa-map"></i> GIS &amp; Spatial Analysis</h3>
+            <div class="tool-chips">
+              <span>ArcGIS Pro</span><span>QGIS</span><span>ArcGIS Online</span>
+              <span>Raster analysis</span><span>Vector analysis</span><span>Spatial modelling</span>
+              <span>Cartography</span><span>Geodatabases</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3><i class="fa-solid fa-code"></i> Programming &amp; Data Analytics</h3>
+            <div class="tool-chips">
+              <span>Python</span><span>SQL</span><span>R</span><span>Power BI</span>
+              <span>DAX</span><span>Advanced Excel</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3><i class="fa-solid fa-database"></i> Data Systems &amp; Integration</h3>
+            <div class="tool-chips">
+              <span>ActivityInfo</span><span>KoboToolbox</span><span>ODK</span>
+              <span>Survey123</span><span>DHIS2</span><span>Data QA/QC</span>
+              <span>Spatial databases</span><span>Multi-source data integration</span>
+            </div>
+          </div>
+        </div>
+        <p class="research-note">
+          Research development areas: hyperspectral satellite data (including PRISMA, EnMAP and EMIT),
+          LiDAR integration, machine learning and deep learning for Earth Observation, multimodal
+          learning, self-supervised learning and geospatial foundation models. These are areas of
+          interest for further training and research, rather than skills claimed as already mastered.
+        </p>
+      </div>
+    </section>
+
+    <section class="alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Selected work</div>
+          <h2>Research &amp; Applied Geospatial Projects</h2>
+          <p>Selected academic and professional work demonstrating the application of GIS, remote sensing and geospatial information to environmental and operational questions.</p>
+        </div>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-type">Earth Observation · IOM</div>
+            <h3>IDP Site Environmental Risk and Land-Cover Change Analysis</h3>
+            <div class="meta">Ethiopia | 2020–2024 analysis period | 59 displacement sites</div>
+            <p>
+              Conducted multi-temporal land-use and land-cover change analysis around 59 internally
+              displaced persons (IDP) sites using Google Earth Engine and Sentinel-2/Landsat imagery.
+              The analysis used 7 km buffers around sites to examine surrounding environmental
+              changes and generate spatial evidence for monitoring and risk assessment.
+            </p>
+            <ul>
+              <li>Processed and analysed multi-date satellite imagery.</li>
+              <li>Prepared land-cover change outputs, maps and spatial summaries.</li>
+              <li>Supported environmental monitoring around displacement locations.</li>
+            </ul>
+            <div class="project-training" style="margin-top:20px;padding:16px 18px;background:#f0f6f8;border-left:3px solid var(--teal);border-radius:9px;">
+              <strong style="display:block;color:var(--navy);margin-bottom:6px;">
+                <i class="fa-solid fa-certificate" style="color:var(--blue);margin-right:7px;"></i>
+                Relevant professional training
+              </strong>
+              <span style="display:block;color:#526779;font-size:.9rem;">
+                Training of Trainers – Environmental and Climate Mainstreaming in Humanitarian Action
+              </span>
+              <span style="display:block;color:#718391;font-size:.82rem;margin-top:5px;">
+                Certificate of Completion · Mezgebedingil Abebe Gezahegn
+              </span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-type">MSc Research · Addis Ababa University</div>
+            <h3>Flood-Hazard Modelling Using Geospatial and Hydrological Data</h3>
+            <div class="meta">MSc in Remote Sensing and Geoinformatics | 2015–2017</div>
+            <p>
+              Undertook academic research on flood-hazard modelling, integrating environmental
+              and terrain-related variables through GIS and remote sensing. The research included
+              application of the Soil Conservation Service Curve Number (SCS-CN) approach.
+            </p>
+            <ul>
+              <li>Integrated land-use/land-cover, soil, slope and rainfall information.</li>
+              <li>Applied geospatial analysis to support flood-hazard assessment.</li>
+              <li>Generated spatial outputs for identifying areas with potential flood hazard.</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-type">Humanitarian Information Management · IOM</div>
+            <h3>Displacement-Site Service Mapping and Monitoring</h3>
+            <div class="meta">Shelter, Land and Site Coordination context</div>
+            <p>
+              Support geospatial and information management workflows that bring together partner
+              reporting, site-level information and service data. Develop maps, dashboards and
+              analytical products to communicate service coverage and information gaps.
+            </p>
+            <ul>
+              <li>Integrate partner-reported spatial and non-spatial datasets.</li>
+              <li>Support data validation and consistent reporting workflows.</li>
+              <li>Prepare maps and dashboards for coordination and decision support.</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-type">Geospatial Data Management · Environmental Due Diligence</div>
+            <h3>Coffee Supply-Chain Farm Plot Data Verification</h3>
+            <div class="meta">Ethiopia | EUDR-related geospatial data workflows</div>
+            <p>
+              Contribute to geospatial data review and farm-plot verification workflows, applying
+              GIS knowledge to assess polygon geometry, spatial data integrity and associated
+              attributes for traceability and environmental due-diligence processes.
+            </p>
+            <ul>
+              <li>Review farm plot geometry and associated spatial attributes.</li>
+              <li>Identify spatial data inconsistencies requiring verification.</li>
+              <li>Support the preparation of more reliable geospatial datasets.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Career</div>
+          <h2>Professional Experience</h2>
+          <p>More than 13 years of experience in geospatial analysis, Earth Observation, database administration and information management.</p>
+        </div>
+        <div class="timeline">
+          <article class="experience">
+            <div class="experience-top">
+              <div>
+                <h3>Information Management and GIS Officer</h3>
+                <div class="company">International Organization for Migration (IOM) – UN Migration | Addis Ababa, Ethiopia</div>
+              </div>
+              <span class="date">October 2023 – Present</span>
+            </div>
+            <ul>
+              <li>Coordinate the collection, integration, analysis and visualization of spatial and non-spatial data from humanitarian partners and institutional stakeholders.</li>
+              <li>Conduct and support satellite-based land-cover and land-use change analysis using Google Earth Engine, Sentinel-2 and Landsat imagery.</li>
+              <li>Develop maps, dashboards and information products to support site monitoring, service mapping and operational decision-making.</li>
+              <li>Maintain and analyse datasets relating to displacement sites, partner presence, services and activities.</li>
+              <li>Apply data quality assurance, validation and harmonization procedures to multi-source reporting datasets.</li>
+              <li>Provide technical support and capacity building on GIS, remote sensing, mobile data collection and information management.</li>
+            </ul>
+          </article>
+
+          <article class="experience">
+            <div class="experience-top">
+              <div>
+                <h3>Geospatial Data Manager / EUDR Data Management</h3>
+                <div class="company">Proma Partners PLC | Ethiopia | Part-time geospatial data work</div>
+              </div>
+              <span class="date">March 2026 – Present</span>
+            </div>
+            <ul>
+              <li>Support review and verification of farm geospatial data for EUDR-related workflows.</li>
+              <li>Check plot geometry and attribute information for spatial integrity and consistency with project requirements.</li>
+              <li>Apply GIS knowledge to identify records and geometries requiring further review.</li>
+              <li>Contribute to reliable spatial datasets for traceability and environmental due-diligence processes.</li>
+            </ul>
+          </article>
+
+          <article class="experience">
+            <div class="experience-top">
+              <div>
+                <h3>Information Management Officer</h3>
+                <div class="company">iMMAP – Information Management and Mine Action Programs | Addis Ababa, Ethiopia</div>
+              </div>
+              <span class="date">October 2022 – September 2023</span>
+            </div>
+            <ul>
+              <li>Collected, managed and analysed spatial and non-spatial data from humanitarian and institutional sources.</li>
+              <li>Produced maps, infographics, needs-assessment outputs and analytical reports for operational planning.</li>
+              <li>Configured and supported mobile data collection workflows using KoboToolbox.</li>
+              <li>Contributed to data quality assurance and the preparation of consistent information products.</li>
+              <li>Supported capacity building on GIS and information management tools.</li>
+            </ul>
+          </article>
+
+          <article class="experience">
+            <div class="experience-top">
+              <div>
+                <h3>GIS Manager</h3>
+                <div class="company">Miya S.a.r.l. | Addis Ababa, Ethiopia</div>
+              </div>
+              <span class="date">May 2022 – September 2022</span>
+            </div>
+            <ul>
+              <li>Coordinated GIS team activities and quality control for geospatial asset-digitization work.</li>
+              <li>Supported geospatial data management, digitization and maintenance of project datasets.</li>
+              <li>Monitored project milestones and prepared performance information for stakeholders.</li>
+              <li>Prepared technical guidance and supported training on geospatial analysis and data management.</li>
+            </ul>
+          </article>
+
+          <article class="experience">
+            <div class="experience-top">
+              <div>
+                <h3>Geospatial Information Analyst and Database Administrator</h3>
+                <div class="company">Information Network Security Administration (INSA) | Addis Ababa, Ethiopia</div>
+              </div>
+              <span class="date">July 2010 – April 2022</span>
+            </div>
+            <ul>
+              <li>Administered geospatial databases and supported data integrity, organization and reliable access.</li>
+              <li>Designed and applied GIS workflows for spatial data collection, processing, analysis and visualization.</li>
+              <li>Prepared base maps, managed spatial datasets and contributed to geospatial database structures.</li>
+              <li>Conducted quality checks and prepared technical reports and geospatial information products.</li>
+              <li>Supported institutional analysis and operational information needs through geospatial methods.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Academic background</div>
+          <h2>Education</h2>
+          <p>Formal academic training in remote sensing, geoinformatics and spatial analysis.</p>
+        </div>
+        <div class="education-grid">
+          <article class="education-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Master of Science in Remote Sensing and Geoinformatics</h3>
+            <div class="institution">Addis Ababa University | Addis Ababa, Ethiopia</div>
+            <div class="year">September 2015 – July 2017</div>
+            <p style="margin-top:13px;color:#526779;font-size:.93rem;">
+              Graduate research focused on flood-hazard modelling using geospatial and environmental
+              datasets, including the SCS Curve Number (SCS-CN) approach.
+            </p>
+          </article>
+          <article class="education-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Bachelor of Science in Geoinformatics</h3>
+            <div class="institution">Adama University | Adama, Ethiopia</div>
+            <div class="year">November 2007 – July 2010</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="development">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Professional development</div>
+          <h2>Selected Training</h2>
+          <p>Additional technical and professional training.</p>
+        </div>
+        <div class="training-grid">
+          <div class="training">
+            <i class="fa-solid fa-leaf"></i>
+            <strong>Training of Trainers – Environmental and Climate Mainstreaming in Humanitarian Action</strong>
+            <span style="display:block;margin-top:7px;color:#718391;font-size:.82rem;">Certificate of Completion · Mezgebedingil Abebe Gezahegn</span>
+          </div>
+          <div class="training">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <strong>Ethical AI in Humanitarian Work</strong>
+            <span style="display:block;margin-top:7px;color:#718391;font-size:.82rem;">Certificate of Completion · Mezgebedingil Abebe Gezahegn</span>
+          </div>
+          <div class="training"><i class="fa-solid fa-chart-pie"></i> OCHA Visualization Communication (VIZCOM) Training</div>
+          <div class="training"><i class="fa-solid fa-chalkboard-user"></i> Basic CCCM Training and Training of Trainers</div>
+          <div class="training"><i class="fa-solid fa-server"></i> ArcGIS Server Enterprise Configuration for Oracle</div>
+          <div class="training"><i class="fa-solid fa-database"></i> Configuring and Managing Multiuser Geodatabases</div>
+          <div class="training"><i class="fa-solid fa-chart-column"></i> Introduction to Data Management and Visualization</div>
+          <div class="training"><i class="fa-solid fa-list-check"></i> Project Management Essentials</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Get in touch</div>
+          <h2>Contact</h2>
+          <p>For academic collaboration, research enquiries and professional opportunities.</p>
+        </div>
+        <div class="contact-wrap">
+          <div class="contact-card dark">
+            <h3>Mezgebedingil Abebe</h3>
+            <p>Geospatial Data Analyst | GIS, Remote Sensing &amp; Earth Observation</p>
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-location-dot"></i><span>Addis Ababa, Ethiopia</span></li>
+              <li><i class="fa-solid fa-phone"></i><a href="tel:+251947723995">+251 94 772 3995</a></li>
+              <li><i class="fa-regular fa-envelope"></i><a href="mailto:mezgebedingil@outlook.com">mezgebedingil@outlook.com</a></li>
+              <li><i class="fa-solid fa-globe"></i><a href="https://mezgebe.ethiotech.net" target="_blank" rel="noopener noreferrer">mezgebe.ethiotech.net</a></li>
+            </ul>
+          </div>
+          <div class="contact-card">
+            <h3>Academic and research interests</h3>
+            <p class="contact-message">
+              I am interested in research and collaboration involving Earth Observation,
+              geospatial analysis, environmental monitoring, natural hazards and the application
+              of emerging AI approaches to satellite data.
+            </p>
+            <p style="margin-top:18px;color:#526779;">
+              <strong>Portfolio:</strong><br>
+              <a href="https://1drv.ms/f/c/abc1c99b8b3f1305/EhNZePGgepNBlSDPyax8GmQBUx-BjbSUd0f-a5-2-nCFaA?e=07JkuX" target="_blank" rel="noopener noreferrer">
+                View selected portfolio materials
+              </a>
+            </p>
+            <p style="margin-top:16px;color:#7a8b98;font-size:.85rem;">
+              Some operational work products may be subject to organizational confidentiality
+              and sharing restrictions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Mezgebedingil Abebe · Geospatial Data Analyst | GIS, Remote Sensing &amp; Earth Observation</div>
+  </footer>
+
+  <a class="back-top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
